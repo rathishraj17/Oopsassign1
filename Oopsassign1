@@ -1,0 +1,41 @@
+package DailyTask;
+
+class Employee{
+	int employeeID;
+	String Department;
+	String role;
+		
+	Employee(int employeeId, String department, String role) { 
+		this.employeeID = employeeId; 
+		this.Department = department;
+		this.role = role; 
+		}
+	public int getSalary() {
+		return 50000;
+		}
+	public String getTodayTask() {
+		return "Complete assigned project tasks"; 
+		}
+
+	public void displayDetails() {
+		System.out.println("Employee ID: " + employeeID);
+		System.out.println("Department: " + Department); 
+		System.out.println("Role: " + role);
+		System.out.println("Salary: " + getSalary());
+		System.out.println("Today's Task: " + getTodayTask()); 
+		}
+
+
+}
+
+public class OopsConcept1 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		Employee emp = new Employee(101, "IT", "Tester");
+		
+		emp.displayDetails();
+
+	}
+
+}
